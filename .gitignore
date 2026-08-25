@@ -1,0 +1,57 @@
+# Operating systems and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+build/
+dist/
+*.whl
+
+# JavaScript and Frappe build output
+node_modules/
+*.log
+logs/
+
+# Secrets, credentials, and local configuration
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+site_config.json
+common_site_config.json
+
+# Frappe Bench sites and private runtime data
+sites/
+.bench/
+frappe-bench/
+backups/
+private/
+*.sql
+*.sql.gz
+*.dump
+*.bak
+*.pdf
+
+# Local development assistants and scratch material
+.claude/
+.codex/
+.agents/
+AGENTS.md
+CLAUDE.md

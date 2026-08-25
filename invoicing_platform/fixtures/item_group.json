@@ -1,0 +1,54 @@
+[
+  {
+    "docstatus": 0,
+    "doctype": "Item Group",
+    "image": null,
+    "is_group": 0,
+    "item_group_defaults": [],
+    "item_group_name": "Advisory Services",
+    "modified": "2026-05-30 01:36:55.773615",
+    "name": "Advisory Services",
+    "old_parent": "All Item Groups",
+    "parent_item_group": "All Item Groups",
+    "taxes": []
+  },
+  {
+    "docstatus": 0,
+    "doctype": "Item Group",
+    "image": null,
+    "is_group": 0,
+    "item_group_defaults": [],
+    "item_group_name": "Compliance Services",
+    "modified": "2026-05-30 01:36:55.816864",
+    "name": "Compliance Services",
+    "old_parent": "All Item Groups",
+    "parent_item_group": "All Item Groups",
+    "taxes": []
+  },
+  {
+    "docstatus": 0,
+    "doctype": "Item Group",
+    "image": null,
+    "is_group": 0,
+    "item_group_defaults": [],
+    "item_group_name": "Consulting Services",
+    "modified": "2026-05-30 01:36:55.828679",
+    "name": "Consulting Services",
+    "old_parent": "All Item Groups",
+    "parent_item_group": "All Item Groups",
+    "taxes": []
+  },
+  {
+    "docstatus": 0,
+    "doctype": "Item Group",
+    "image": null,
+    "is_group": 0,
+    "item_group_defaults": [],
+    "item_group_name": "Other Services",
+    "modified": "2026-05-30 01:36:55.840590",
+    "name": "Other Services",
+    "old_parent": "All Item Groups",
+    "parent_item_group": "All Item Groups",
+    "taxes": []
+  }
+]

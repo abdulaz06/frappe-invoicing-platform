@@ -1,0 +1,86 @@
+[
+ {
+  "company": "Demo Company",
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Sales Taxes and Charges Template",
+  "is_default": 1,
+  "modified": "2026-05-30 01:40:07.647571",
+  "name": "UAE VAT 5% - DEMO",
+  "tax_category": null,
+  "taxes": [
+   {
+    "account_currency": "AED",
+    "account_head": "VAT Output - DEMO",
+    "base_tax_amount": 0.0,
+    "base_tax_amount_after_discount_amount": 0.0,
+    "base_total": 0.0,
+    "charge_type": "On Net Total",
+    "cost_center": "Main - DEMO",
+    "description": "VAT @ 5%",
+    "dont_recompute_tax": 0,
+    "included_in_paid_amount": 0,
+    "included_in_print_rate": 0,
+    "item_wise_tax_detail": null,
+    "parent": "UAE VAT 5% - DEMO",
+    "parentfield": "taxes",
+    "parenttype": "Sales Taxes and Charges Template",
+    "project": null,
+    "rate": 5.0,
+    "row_id": null,
+    "tax_amount": 0.0,
+    "tax_amount_after_discount_amount": 0.0,
+    "total": 0.0
+   }
+  ],
+  "title": "UAE VAT 5%"
+ },
+ {
+  "company": "Demo Company",
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Sales Taxes and Charges Template",
+  "is_default": 0,
+  "modified": "2026-05-30 01:40:07.831412",
+  "name": "UAE VAT 0% (Zero Rated) - DEMO",
+  "tax_category": "Zero Rated",
+  "taxes": [
+   {
+    "account_currency": "AED",
+    "account_head": "VAT Output - DEMO",
+    "base_tax_amount": 0.0,
+    "base_tax_amount_after_discount_amount": 0.0,
+    "base_total": 0.0,
+    "charge_type": "On Net Total",
+    "cost_center": "Main - DEMO",
+    "description": "VAT @ 0% (Zero Rated)",
+    "dont_recompute_tax": 0,
+    "included_in_paid_amount": 0,
+    "included_in_print_rate": 0,
+    "item_wise_tax_detail": null,
+    "parent": "UAE VAT 0% (Zero Rated) - DEMO",
+    "parentfield": "taxes",
+    "parenttype": "Sales Taxes and Charges Template",
+    "project": null,
+    "rate": 0.0,
+    "row_id": null,
+    "tax_amount": 0.0,
+    "tax_amount_after_discount_amount": 0.0,
+    "total": 0.0
+   }
+  ],
+  "title": "UAE VAT 0% (Zero Rated)"
+ },
+ {
+  "company": "Demo Company",
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Sales Taxes and Charges Template",
+  "is_default": 0,
+  "modified": "2026-05-30 01:40:08.306768",
+  "name": "UAE Out of Scope - DEMO",
+  "tax_category": "Out of Scope",
+  "taxes": [],
+  "title": "UAE Out of Scope"
+ }
+]

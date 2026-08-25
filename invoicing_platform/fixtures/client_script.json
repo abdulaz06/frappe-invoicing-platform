@@ -1,0 +1,13 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Sales Invoice",
+  "enabled": 1,
+  "modified": "2026-05-30 01:47:13.351709",
+  "module": "Invoicing Platform",
+  "name": "Demo Sales Invoice Reverse Charge",
+  "script": "frappe.ui.form.on('Sales Invoice', {\n    reverse_charge_flag: function(frm) {\n        if (frm.doc.reverse_charge_flag) {\n            frm.set_value('taxes_and_charges', 'UAE Out of Scope - DEMO').then(function() {\n                frm.clear_table('taxes');\n                frm.refresh_field('taxes');\n            });\n            frappe.msgprint({\n                title: __('Reverse Charge'),\n                indicator: 'orange',\n                message: __('Reverse charge applies. VAT will not be charged on this invoice. A note will appear on the printed invoice.')\n            });\n        }\n    }\n});",
+  "view": "Form"
+ }
+]

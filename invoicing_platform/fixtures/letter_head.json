@@ -1,0 +1,25 @@
+[
+  {
+    "align": "Left",
+    "content": "{% set co = frappe.db.get_value('Company', doc.company, ['company_name', 'tax_id', 'phone_no', 'email', 'company_logo'], as_dict=True) %}\n<div style=\"display:flex; justify-content:space-between; align-items:flex-start; padding:10px 24px 8px; border-bottom:2px solid #0f766e; font-family:Helvetica,Arial,sans-serif;\">\n  <div style=\"display:flex; align-items:center;\">\n    {% if co.company_logo %}\n      <img src=\"{{ co.company_logo }}\" style=\"max-height:52px; max-width:160px; object-fit:contain; display:block;\">\n    {% else %}\n      <div>\n        <div style=\"font-size:15pt; font-weight:bold; color:#0f766e; letter-spacing:0.5px; line-height:1.1;\">{{ co.company_name }}</div>\n        <div style=\"font-size:7.5pt; color:#64748b; letter-spacing:1px; text-transform:uppercase; margin-top:3px;\">Professional Services</div>\n      </div>\n    {% endif %}\n  </div>\n  <div style=\"text-align:right; font-size:8.5pt; color:#475569; line-height:1.6;\">\n    <div style=\"font-size:10pt; font-weight:bold; color:#0f766e;\">{{ co.company_name }}</div>\n    <div>100 Example Avenue, Demo District, Dubai, UAE</div>\n    {% if co.phone_no or co.email %}<div>{% if co.phone_no %}{{ co.phone_no }}{% endif %}{% if co.phone_no and co.email %}&nbsp;&nbsp;{% endif %}{% if co.email %}{{ co.email }}{% endif %}</div>{% endif %}\n    {% if co.tax_id %}<div>Tax ID:&nbsp;<strong>{{ co.tax_id }}</strong></div>{% endif %}\n  </div>\n</div>",
+    "disabled": 0,
+    "docstatus": 0,
+    "doctype": "Letter Head",
+    "footer": "<div style=\"text-align:center; font-family:Helvetica,Arial,sans-serif; font-size:7pt; color:#94a3b8; padding:5px 24px; border-top:1px solid #cbd5e1;\">\n  {{ doc.company }} | Synthetic portfolio environment\n</div>",
+    "footer_align": "Left",
+    "footer_image": null,
+    "footer_image_height": 0.0,
+    "footer_image_width": 0.0,
+    "footer_script": null,
+    "footer_source": "HTML",
+    "header_script": null,
+    "image": null,
+    "image_height": 0.0,
+    "image_width": 0.0,
+    "is_default": 1,
+    "letter_head_name": "Demo Company Letter Head",
+    "modified": "2026-05-30 03:08:48.653048",
+    "name": "Demo Company Letter Head",
+    "source": "HTML"
+  }
+]
